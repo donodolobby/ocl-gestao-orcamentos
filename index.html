@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OCL - Gestão de Orçamentos</title>
+
+    <meta name="theme-color" content="#121212">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="marca">
+            <img src="assets/logo.png" alt="Logotipo OCL">
+            <div>
+                <h1>OCL</h1>
+                <p>Ladrilhos e Remodelações</p>
+            </div>
+        </div>
+
+        <div id="utilizador">
+            Sessão não iniciada
+        </div>
+    </header>
+
+    <nav class="menu">
+        <button class="ativo" data-pagina="inicio">
+            Início
+        </button>
+
+        <button data-pagina="orcamentos">
+            Orçamentos
+        </button>
+
+        <button data-pagina="clientes">
+            Clientes
+        </button>
+
+        <button data-pagina="obras">
+            Obras
+        </button>
+
+        <button data-pagina="configuracoes">
+            Configurações
+        </button>
+    </nav>
+
+    <main id="conteudo">
+
+        <section id="inicio" class="pagina">
+
+            <h2>Resumo geral</h2>
+            <p>Painel de gestão de orçamentos e obras.</p>
+
+            <div class="indicadores">
+
+                <article class="card">
+                    <h3>Total de orçamentos</h3>
+                    <strong id="total-orcamentos">—</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Em elaboração</h3>
+                    <strong id="total-elaboracao">—</strong>
+                </article>
+
+                <article class="card">
+                    <h3>A aguardar aprovação</h3>
+                    <strong id="total-pendentes">—</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Aprovados</h3>
+                    <strong id="total-aprovados">—</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Em execução</h3>
+                    <strong id="total-execucao">—</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Concluídos</h3>
+                    <strong id="total-concluidos">—</strong>
+                </article>
+
+                <article class="card">
+                    <h3>Recusados</h3>
+                    <strong id="total-recusados">—</strong>
+                </article>
+
+                <article class="card financeiro">
+                    <h3>Valor total dos orçamentos</h3>
+                    <strong id="valor-total">—</strong>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="orcamentos" class="pagina" hidden>
+            <h2>Orçamentos</h2>
+            <button id="novo-orcamento" disabled>
+                + Novo orçamento
+            </button>
+            <div id="lista-orcamentos"></div>
+        </section>
+
+        <section id="clientes" class="pagina" hidden>
+            <h2>Clientes</h2>
+            <button id="novo-cliente" disabled>
+                + Novo cliente
+            </button>
+            <div id="lista-clientes"></div>
+        </section>
+
+        <section id="obras" class="pagina" hidden>
+            <h2>Gestão de obras</h2>
+            <div id="lista-obras"></div>
+        </section>
+
+        <section id="configuracoes" class="pagina" hidden>
+            <h2>Configurações</h2>
+            <div id="dados-empresa"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>OCL - Ladrilhos e Remodelações</p>
+        <p>Gestão de Orçamentos | Versão 2.0</p>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+
+</body>
+</html>
